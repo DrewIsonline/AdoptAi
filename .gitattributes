@@ -1,0 +1,47 @@
+# ==========================
+# Drew Is Standard .gitattributes
+# For Bots, Apps & Streamlit Projects
+# ==========================
+
+# --- Text files (normalize line endings to LF in repo) ---
+*.py     text eol=lf
+*.txt    text eol=lf
+*.md     text eol=lf
+*.html   text eol=lf
+*.css    text eol=lf
+*.js     text eol=lf
+*.json   text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.ini    text eol=lf
+*.cfg    text eol=lf
+
+# --- Docs (always text normalized) ---
+*.rst    text eol=lf
+*.tex    text eol=lf
+
+# --- Windows batch/scripts (keep CRLF so they run right) ---
+*.bat    text eol=crlf
+*.cmd    text eol=crlf
+
+# --- Shell scripts (LF for Unix/Linux/Mac) ---
+*.sh     text eol=lf
+
+# --- Binary files (never modify, always keep raw) ---
+*.ico    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.pdf    binary
+*.exe    binary
+*.msi    binary
+*.zip    binary
+*.tar    binary
+*.gz     binary
+
+# --- Fonts (don’t mess with binaries) ---
+*.ttf    binary
+*.otf    binary
+*.woff   binary
+*.woff2  binary

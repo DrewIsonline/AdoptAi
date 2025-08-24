@@ -1,0 +1,63 @@
+# ==========================
+# Drew Is Standard .gitignore
+# For Bots, Apps & Streamlit Projects
+# ==========================
+
+# ---- Python Cache & Build ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ---- Virtual Environments ----
+.env
+.venv/
+venv/
+env/
+
+# ---- Config & Secrets ----
+# (Protect API keys, local settings, etc.)
+config.json
+*.json
+*.yaml
+*.yml
+*.ini
+*.cfg
+*.key
+*.pem
+*.secret
+*.token
+
+# ---- Build & Distribution ----
+build/
+dist/
+output/
+*.exe
+*.msi
+*.zip
+*.tar
+*.gz
+
+# ---- Logs & Temp ----
+*.log
+*.tmp
+*.bak
+
+# ---- Streamlit & App State ----
+.streamlit/
+*.db
+*.sqlite3
+
+# ---- IDE & Editor Junk ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS Junk ----
+.DS_Store
+Thumbs.db

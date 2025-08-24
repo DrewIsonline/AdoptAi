@@ -1,0 +1,95 @@
+# AdoptAI Community Pro - Python Dependencies
+
+# Core Flask Framework
+Flask==3.1.1
+Flask-CORS==6.0.0
+Flask-JWT-Extended==4.6.0
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.0.5
+Flask-Mail==0.9.1
+Flask-Limiter==3.5.0
+
+# Database
+SQLAlchemy==2.0.41
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Redis Cache
+redis==5.0.1
+Flask-Caching==2.1.0
+
+# Authentication & Security
+Werkzeug==3.1.3
+cryptography==41.0.8
+bcrypt==4.1.2
+PyJWT==2.8.0
+
+# AI Providers
+openai==1.3.7
+anthropic==0.7.8
+google-generativeai==0.3.2
+
+# Payment Processing
+stripe==7.8.0
+
+# HTTP & API
+requests==2.31.0
+urllib3==2.1.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.25.2
+
+# File Handling
+Pillow==10.1.0
+python-magic==0.4.27
+
+# Email & Communication
+email-validator==2.1.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+pydantic==2.5.2
+
+# Monitoring & Logging
+sentry-sdk[flask]==1.38.0
+
+# Production Server
+gunicorn==21.2.0
+gevent==23.9.1
+
+# Development & Testing
+pytest==7.4.3
+pytest-flask==1.3.0
+coverage==7.3.2
+
+# Utilities
+click==8.2.1
+python-dateutil==2.8.2
+pytz==2023.3
+
+# File Upload & Storage
+boto3==1.34.0
+botocore==1.34.0
+
+# Background Tasks
+celery==5.3.4
+kombu==5.3.4
+
+# API Documentation
+flask-restx==1.3.0
+marshmallow==3.20.2
+
+# Rate Limiting & Security
+slowapi==0.1.9
+python-multipart==0.0.6
+
+# Health Checks
+healthcheck==1.3.3
+
+# Template Dependencies
+blinker==1.9.0
+itsdangerous==2.2.0
+Jinja2==3.1.6
+MarkupSafe==3.0.2
+typing_extensions==4.14.0
